@@ -2,22 +2,24 @@
 
 > Bảng 1 theo [Nhiệm vụ 1](../docs/04-nhiem-vu-1-gia-thuyet.md), bảng 2 theo [Nhiệm vụ 2](../docs/05-nhiem-vu-2-uu-tien.md). Ít nhất **5 việc**; tối đa 10. Việc không dùng thì để trống cả dòng ở hai bảng. Không xuống dòng và không dùng dấu `|` trong ô.
 
+"Ngày N" tính từ ngày bắt đầu thử nghiệm (ngày 0). "Người thử" là 30 sinh viên và người đi làm hay ghi vội việc trên điện thoại, tuyển theo tiêu chí phỏng vấn ngày 17. Nguồn việc: Insight Summary ngày 17, Next Change và Still Unproven ngày 19, Solution Parking Lot ngày 17, các dòng `Chưa` ở NV0.
+
 ## Bảng 1 · Giả thuyết (Nhiệm vụ 1)
 
 Mẫu câu: *Ta tin rằng [làm X] cho [ai] sẽ [đạt kết quả Y]. Ta biết mình đúng khi [chỉ số] đạt [ngưỡng] trước [ngày].*
 
 | # | Việc, cho ai | Kết quả muốn đạt | Giả thuyết: Ta tin rằng … sẽ … | Chỉ số, ngưỡng, ngày kiểm chứng |
 |---|---|---|---|---|
-| 1 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 5 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 6 | | | | |
-| 7 | | | | |
-| 8 | | | | |
-| 9 | | | | |
-| 10 | | | | |
+| 1 | AI tìm việc trong ghi chú chữ mỗi tối 21:30, đoán hạn và đặt nhắc, cho người ghi vội việc trên điện thoại | Người dùng không phải tự đọc lại ghi chú mà vẫn có danh sách việc đúng hạn | Ta tin rằng nếu tối nào AI cũng đọc hộ ghi chú trong ngày và lọc ra việc kèm hạn, người ghi vội sẽ không cần ngồi xem lại nữa (bước cả P1 lẫn P2 đều thú nhận hay bỏ qua), nhờ đó số việc bị quên sẽ giảm | ≥ 85% việc AI đề xuất được người thử giữ nguyên không sửa, trên ≥ 500 việc, và bỏ sót ≤ 5% việc thật trên bộ đề 300 ghi chú, trước ngày 60 |
+| 2 | Nhắc bắt đầu sớm cho việc nhiều ngày (nhắc trước hạn 1–3 ngày theo độ dài việc), cho người có việc nhóm, bài lab, báo cáo | Việc dài ngày được bắt đầu kịp, không còn cảnh "vắt chân lên cổ" mà P1 kể | Ta tin rằng nhắc vào ngày nên bắt tay làm, chứ không phải ngày nộp, sẽ khiến người có việc kéo dài nhiều ngày bắt đầu sớm hơn và không còn phải chạy nước rút sát hạn | ≥ 70% việc nhiều ngày được đánh dấu xong trước hạn ở nhóm có nhắc sớm, so với ≤ 55% ở nhóm chỉ nhắc ngày hạn, trên ≥ 200 việc nhiều ngày, trước ngày 150 |
+| 3 | Hiện ngay trên từng thẻ việc phần trích ghi chú gốc, tô vàng cụm ngày giờ AI dựa vào, kèm ngày thay thế cho việc độ chắc Trung bình (Next Change ngày 19), cho người dùng xem danh sách tối | Người dùng kiểm được phần AI đoán trong vài giây, không tin nhầm | Ta tin rằng khi câu ghi chú gốc và cụm ngày giờ hiện thẳng trên thẻ, người dùng sẽ tự bắt được chỗ AI đoán sai hạn chỉ bằng một cái liếc, trước khi lỡ việc | Trong buổi test cài sẵn 1 hạn sai trong 7 ghi chú, ≥ 70% người thử tự phát hiện và sửa trong 3 phút, trên ≥ 20 người, trước ngày 45 |
+| 4 | Xây bộ đề chuẩn 300 ghi chú có nhãn (việc chìm), cho đội sản phẩm | Đo được tỷ lệ AI nhận đúng việc và đoán đúng hạn trước khi cho AI tự đặt nhắc | Ta tin rằng có 300 ghi chú thật được 2 người gán nhãn độc lập thì nhóm sẽ biết AI đúng đến đâu bằng một con số cụ thể, thay vì dựa vào 7 ghi chú mẫu dựng sẵn ở ngày 19 | 2 người chấm độc lập khớp nhãn "là việc" và "hạn đúng" ≥ 85% trên 300 ghi chú, trước ngày 30 |
+| 5 | Phân loại rủi ro, mẫu đồng ý xử lý dữ liệu cá nhân và cài đặt quyền riêng tư (việc chìm), cho mọi người dùng | Người dùng yên tâm cho AI đọc ghi chú; đủ điều kiện tuân thủ trước Mức 2 | Ta tin rằng nếu người dùng tự chọn được thư mục cho AI đọc, tắt được tự gom, xoá được dữ liệu và luôn biết mình đang dùng AI, họ sẽ sẵn lòng bật tính năng trên ghi chú thật | ≥ 80% người được mời đồng ý bật tính năng, 100% người thử thấy thông báo "đang dùng AI" ở lần đầu, và có văn bản phân loại rủi ro được duyệt, trước ngày 45 |
+| 6 | Nhật ký từng thẻ việc và bảng giám sát (việc chìm), cho đội sản phẩm | Có số để chấm cổng, rà soát 30/60/90, đo chi phí thật và lùi mức khi cần | Ta tin rằng lưu lại từng đề xuất của AI cùng thao tác của người dùng và chi phí mỗi lần gọi mô hình sẽ cho nhóm đủ số để chấm cổng, biết chi phí thật và nhận ra ai bấm Giữ mà không đọc | 100% thẻ việc có nhật ký (đề xuất, độ chắc, Giữ/Sửa/Bỏ/Hoàn tác, chi phí) và bảng giám sát trễ ≤ 24 giờ, trước ngày 30 |
+| 7 | Đọc chữ trong ảnh chụp và nội dung ghi âm để gom việc, cho người hay chụp slide hoặc nói vội | Không bỏ sót việc nằm trong ảnh và ghi âm | Ta tin rằng khi AI đọc được cả ảnh chụp slide và ghi âm, những việc người dùng ghi bằng ảnh hay giọng nói cũng sẽ được nhắc, mà độ đúng không bị kéo xuống | Tỷ lệ nhận đúng việc từ ảnh và ghi âm ≥ 85% trên ≥ 100 ghi chú dạng ảnh hoặc ghi âm trong bộ đề, trước ngày 120 |
+| 8 | Học cách người dùng hay ghi ngày (ví dụ "trước thứ 6" của người này luôn là tối thứ Năm), cho người dùng lâu | Hạn đoán sát thói quen từng người, ít phải Đổi ngày | Ta tin rằng khi AI nhớ được cách từng người hay nói về ngày (ví dụ "trước thứ 6" của một người luôn có nghĩa là tối thứ Năm), những hạn mơ hồ sẽ được đoán trúng hơn và người dùng ít phải sửa | Tỷ lệ Đổi ngày ở việc độ chắc Trung bình giảm ≥ 30% so với không học, trên ≥ 1.000 việc, trước ngày 240 |
+| 9 | Cho người dùng tự chọn giờ nhắc thay vì cố định 19:00 (tester 2 ngày 19 đề nghị), cho người có lịch học, làm khác nhau | Nhắc đến lúc người dùng thật sự có thể làm | Ta tin rằng cho người dùng tự đặt giờ nhắc thay vì cố định 19:00 sẽ khiến nhắc đến đúng lúc họ rảnh, nên họ phản hồi nhắc nhiều hơn | ≥ 20% người thử đổi giờ nhắc mặc định và tỷ lệ mở nhắc của họ tăng ≥ 10 điểm % so với trước khi đổi, trên ≥ 30 người, trước ngày 75 |
+| 10 | Tự đọc tin nhắn Zalo và email để gom việc, cho người nhận việc qua chat | Gom cả việc chưa được ghi vào app ghi chú | Ta tin rằng nếu đọc thẳng Zalo và email, AI sẽ bắt thêm được những việc người dùng nhận qua chat mà quên chép vào ghi chú | ≥ 30% việc người thử làm trong tuần đến từ Zalo hoặc email mà không có trong ghi chú, đo bằng nhật ký tự khai của ≥ 20 người, trước ngày 90 |
 
 ## Bảng 2 · Chấm điểm ưu tiên (Nhiệm vụ 2)
 
@@ -25,15 +27,15 @@ Cột **Điểm** và **Hạng** để trống: chạy `python3 scripts/tinh_die
 
 | # | Độ phủ (1–5) | Tác động (1–5) | Tự tin (0,5 / 0,8 / 1) | Công sức (1–5) | Sẵn sàng dữ liệu (0–1) | Sẵn sàng đánh giá (0–1) | Rủi ro bị nuốt (0–1) | Điểm | Hạng | Chọn | Lý do |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | | | | | | | | | | | |
-| 2 | | | | | | | | | | | |
-| 3 | | | | | | | | | | | |
-| 4 | | | | | | | | | | | |
-| 5 | | | | | | | | | | | |
-| 6 | | | | | | | | | | | |
-| 7 | | | | | | | | | | | |
-| 8 | | | | | | | | | | | |
-| 9 | | | | | | | | | | | |
-| 10 | | | | | | | | | | | |
+| 1 | 5 | 4 | 0,8 | 3 | 0,4 | 0,2 | 0,6 | 2,43 | 4 | Tự làm | Đây là lõi của sản phẩm và là hướng cả 2 tester ngày 19 chọn. Điểm chỉ đứng thứ 4 vì Sẵn sàng đánh giá mới 0,2 (chưa có bộ đề) và Rủi ro bị nuốt 0,6 (mô hình nền trích việc đã khá tốt). Tôi vẫn tự làm vì phần khác biệt nằm ở cách nhắc và cách người dùng kiểm, và đưa vào tầng Bây giờ ở Mức 0 lên 1 ngay sau khi có bộ đề (việc 4) |
+| 2 | 3 | 5 | 0,5 | 2 | 0,4 | 0,2 | 0,3 | 2,07 | 7 | Tự làm | Giải đúng Insight 3 của P1 ở ngày 17; Rủi ro bị nuốt chỉ 0,3 vì đây là cách nhắc riêng của nhóm, không phải năng lực mô hình. Tự tin để 0,5 vì mới có một người kể. Việc này cần AI tự đặt nhắc chạy ổn (Mức 2) và cần số việc nhiều ngày từ nhật ký, nên tôi để tầng Tiếp theo dù hạng 7 |
+| 3 | 5 | 3 | 0,8 | 1 | 0,8 | 0,3 | 0,2 | 8,37 | 1 | Tự làm | Gần như không tốn công (Công sức 1): ghi chú gốc nằm sẵn trong app nên Sẵn sàng dữ liệu 0,8. Tự tin 0,8 vì tester 2 đã mở "Vì sao?" rồi mà vẫn đòi xem nguồn; nhóm đã chốt đây là thay đổi kế tiếp ở ngày 19 |
+| 4 | 4 | 4 | 1 | 2 | 0,4 | 0,1 | 0,1 | 4,75 | 2 | Tự làm | Tôi chấm Tự tin 1 vì lý do chắc chắn: thiếu bộ đề thì không chấm được bất kỳ cổng nào (NV0 dòng 4 đang Chưa). Bộ đề là dữ liệu riêng của nhóm nên Rủi ro bị nuốt chỉ 0,1 |
+| 5 | 5 | 3 | 0,8 | 2 | 0,5 | 0,3 | 0,1 | 3,99 | 3 | Tự làm | Có hạn cứng: Luật Trí tuệ nhân tạo đòi báo người dùng đang dùng AI ngay từ Mức 0 và phân loại rủi ro trước Mức 2, trong khi ghi chú có tên người và chuyện tiền bạc (design sheet §3.6). Đây là cam kết của chính nhóm nên không mua ngoài được |
+| 6 | 3 | 3 | 0,8 | 2 | 0,5 | 0,3 | 0,2 | 2,27 | 5 | Tự làm | Mọi cổng, mọi lần rà soát 30/60/90 và cả chi phí thật (NV0 dòng 1 và 6 đều Chưa) đều phải lấy số từ đây. Công sức 2, làm cùng lúc với bộ đề |
+| 7 | 3 | 3 | 0,5 | 3 | 0,3 | 0,1 | 0,9 | 0,50 | 10 | Mua | Rủi ro bị nuốt 0,9: đọc chữ trong ảnh và đổi giọng nói thành chữ là việc ai cũng làm, đã có dịch vụ đo được chất lượng. Tôi mua phần này, chỉ tự làm bước gom việc phía sau, và đưa vào tầng Tiếp theo khi bộ đề có đủ 100 ghi chú ảnh hoặc ghi âm |
+| 8 | 4 | 3 | 0,5 | 4 | 0,2 | 0,1 | 0,4 | 0,69 | 8 | Chờ | Sẵn sàng dữ liệu mới 0,2 vì chưa có lịch sử Đổi ngày để học; vài tháng nữa mô hình nền cũng có thể tự làm tốt hơn. Xem lại ngày 120, khi nhật ký có từ 1.000 lượt Đổi ngày |
+| 9 | 4 | 2 | 0,5 | 1 | 0,9 | 0,3 | 0,7 | 2,08 | 6 | Chờ | Mới 1 tester nêu (Tự tin 0,5), và app nhắc việc nào cũng có cài đặt này (Rủi ro bị nuốt 0,7). Xem lại ngày 60: làm nếu nhật ký cho thấy từ 20% người thử Hoàn tác hoặc dời nhắc 19:00 |
+| 10 | 4 | 4 | 0,5 | 5 | 0,1 | 0,1 | 0,7 | 0,57 | 9 | Không làm | Sẵn sàng dữ liệu 0,1: muốn làm phải xin quyền đọc tin nhắn có cả lời của người khác, vượt khỏi phạm vi ghi chú và rủi ro riêng tư rất cao; Công sức 5. P1 vốn đã tự chép tin Zalo sang app, nên tôi giữ phạm vi ghi chú. Chỉ bàn lại nếu khảo sát người thử cho thấy từ 30% việc nằm ngoài ghi chú |
 
-- Vì sao việc hạng 1 đứng đầu: <!-- Điền: 1–2 câu, dẫn về hệ số nào -->
+- Vì sao việc hạng 1 đứng đầu: việc 3 đứng đầu chủ yếu nhờ Công sức 1, nên điểm cơ bản là 12, gấp rưỡi việc đứng thứ hai (8). Thêm vào đó, ghi chú gốc có sẵn trong app (Sẵn sàng dữ liệu 0,8) và đây là cách nhóm trình bày bằng chứng chứ không phải thứ mô hình nền làm thay được (Rủi ro bị nuốt 0,2). Dù vậy, việc tôi làm trước trong thực tế là bộ đề (việc 4) và nhật ký (việc 6), vì phải có chúng mới chấm được cổng cho việc 1 và việc 3.

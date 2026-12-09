@@ -2,6 +2,13 @@
 
 Ghi rõ việc AI làm, bạn hoặc nhóm làm, và đã kiểm lại thế nào. Không dùng AI thì thay bảng bằng dòng `Không dùng AI trong bài này.` Xem [hướng dẫn](../docs/08-nhiem-vu-5-va-nop-bai.md#ai-log).
 
+Công cụ: Claude (Claude Opus 5.5), ngày 09/12/2026. Tôi yêu cầu Claude đọc đề lab ngày 23 và hai repo của nhóm Sunshine (ngày 17, ngày 19), rồi soạn bản nháp cho cả 6 file. Cột cuối ghi những gì đã được kiểm (bằng script hoặc đối chiếu với repo gốc) và những gì tôi tự quyết.
+
 | Việc | AI làm gì? | Bạn làm gì? | Đã kiểm lại và sửa thế nào? |
 |---|---|---|---|
-| <!-- Điền --> | | | |
+| Đổi sản phẩm (NV0) | Phát hiện bài đang điền dở theo sản phẩm VulnPilot (dự án khác), đề xuất viết lại toàn bộ theo case "Gom việc từ ghi chú" của lab 17–19 | Xác nhận chủ đề bài là "Gom việc từ ghi chú" | Bỏ toàn bộ nội dung VulnPilot, không giữ số nào của dự án đó |
+| Gom đầu vào và số thật (NV0) | Đọc notes phỏng vấn ngày 17, README và design sheet ngày 19; trích các số: P2 tìm lại một việc mất 1–2 phút, 2/2 tester chọn Option C, bộ 7 ghi chú có 6 việc, 2 việc độ chắc Cao, 1 việc vào "Cần bạn xem" | Chọn dùng số thật từ hai repo công khai của nhóm thay vì tự đặt số | Ghi rõ kết quả AI trong prototype ngày 19 là dựng sẵn, không phải AI chạy thật, nên dòng 4 (bộ đề) ghi `Chưa` |
+| Rủi ro bị nuốt (NV1, câu hỏi phản biện) | Trả lời câu "Việc nào có thể bị mô hình miễn phí làm thay trong 12 tháng?": đọc ảnh và ghi âm (rất dễ bị nuốt, đã có dịch vụ sẵn), trích việc từ ghi chú chữ (khá dễ, app ghi chú lớn có thể thêm), tự chọn giờ nhắc (tính năng phổ biến); khó bị nuốt là bộ đề riêng, nhắc bắt đầu sớm theo quy trình, nguồn trên thẻ | Chấm cột Rủi ro bị nuốt theo câu trả lời này | Giữ đề xuất; chấm việc 7 là 0,9 và chọn Mua; việc 1 chấm 0,6 thay vì 0,8 vì phần nhắc và kiểm là của nhóm |
+| Chấm điểm (NV2) | Đề xuất 7 hệ số cho 10 việc và lý do | Chạy `tinh_diem.py --ghi` để script điền Điểm, Hạng | Sửa Sẵn sàng đánh giá của việc 9 từ 0,5 xuống 0,3 vì NV0 dòng 4 là `Chưa` (RUBRIC 2b); Tự tin 1 chỉ để ở việc 4 với lý do "không có bộ đề thì không chấm được cổng" |
+| Mức tự động và chi phí (NV3) | Soạn 4 mức theo Option B và C ngày 19, cổng đủ 4 phần, ước lượng chi phí mô hình 100 đ, hạ tầng 30 đ, 1 phút duyệt, 30.000 đ một giờ | Chọn cách tính giá trị mỗi việc theo thời gian tiết kiệm vì sản phẩm chưa có giá | Kiểm cỡ mẫu theo quy tắc ba (300 việc độ chắc Cao cho lỗi < 1%, 1.000 ca cho < 0,3%, 3.000 ca cho < 0,1%); ghi rõ mọi số chi phí là ước lượng, tự tin 0,5, và phần duyệt là thời gian của người dùng chứ không phải tiền nhóm trả |
+| Slide lãnh đạo (NV5) | Rút gọn 5 ô, dựng slide PDF 2 trang | Chọn đặt ô 1 là quyết định ngày 90 thay vì ngày giao | `kiem_nop_bai.py` kiểm mỗi ô ≤ 60 chữ; đối chiếu số trên slide với bảng ba tầng, bỏ các số không có trong bảng ("khoảng 2 tuần" chấm bộ đề, "1 kỹ sư") khỏi ô 3 |

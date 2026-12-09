@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Ánh Dương
+- Mã học viên: 2A202604087
+- Lớp: L3B - Track 1
+- Sản phẩm AI: **Gom việc từ ghi chú** (Case 5, lab ngày 17–19): mỗi tối 21:30, AI trong app ghi chú đọc các ghi chú mới trong ngày (chữ, ảnh, ghi âm, tin dán từ Zalo), tìm việc cần làm, đoán hạn và đặt nhắc bắt đầu đúng lúc, cho sinh viên và người đi làm hay ghi vội việc trên điện thoại. Nguồn: [Day 17](https://github.com/ThuThaoVuong/K5-Track1-Day17-Sunshine), [Day 19](https://github.com/ThuThaoVuong/K5-Track1-Day19-Sunshine)
 
 | Nhiệm vụ | File |
 |---|---|
